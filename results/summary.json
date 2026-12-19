@@ -1,0 +1,196 @@
+{
+  "test": {
+    "pooled": {
+      "swan_iou": {
+        "episodes": 12000,
+        "answers": 10664,
+        "errors": 3421,
+        "requests": 0,
+        "mean_return": -0.53675,
+        "coverage": 0.8886666666666667,
+        "query_rate": 0.0,
+        "error_per_answer": 0.32079894973743434
+      },
+      "motion": {
+        "episodes": 12000,
+        "answers": 12000,
+        "errors": 2060,
+        "requests": 0,
+        "mean_return": 0.14166666666666666,
+        "coverage": 1.0,
+        "query_rate": 0.0,
+        "error_per_answer": 0.17166666666666666
+      },
+      "abstain": {
+        "episodes": 12000,
+        "answers": 0,
+        "errors": 0,
+        "requests": 0,
+        "mean_return": 0.0,
+        "coverage": 0.0,
+        "query_rate": 0.0,
+        "error_per_answer": null
+      },
+      "tuned_rule": {
+        "episodes": 12000,
+        "answers": 9538,
+        "errors": 647,
+        "requests": 3883,
+        "mean_return": 0.4670050000000001,
+        "coverage": 0.7948333333333333,
+        "query_rate": 0.32358333333333333,
+        "error_per_answer": 0.06783392744810232
+      },
+      "fixed_mix": {
+        "episodes": 12000,
+        "answers": 9658,
+        "errors": 335,
+        "requests": 5700,
+        "mean_return": 0.5797500000000001,
+        "coverage": 0.8048333333333333,
+        "query_rate": 0.475,
+        "error_per_answer": 0.0346862704493684
+      },
+      "adaptive_no_query": {
+        "episodes": 12000,
+        "answers": 6804,
+        "errors": 190,
+        "requests": 0,
+        "mean_return": 0.48783333333333334,
+        "coverage": 0.567,
+        "query_rate": 0.0,
+        "error_per_answer": 0.02792475014697237
+      },
+      "adaptive": {
+        "episodes": 12000,
+        "answers": 9421,
+        "errors": 253,
+        "requests": 5668,
+        "mean_return": 0.5946466666666667,
+        "coverage": 0.7850833333333334,
+        "query_rate": 0.4723333333333333,
+        "error_per_answer": 0.026854898630718608
+      }
+    },
+    "adaptive_minus": {
+      "fixed_mix": {
+        "delta": 0.014896666666666666,
+        "ci95": [
+          0.005980749999999999,
+          0.024312
+        ]
+      },
+      "adaptive_no_query": {
+        "delta": 0.10681333333333337,
+        "ci95": [
+          0.09449925000000003,
+          0.11841912500000001
+        ]
+      },
+      "tuned_rule": {
+        "delta": 0.12764166666666668,
+        "ci95": [
+          0.11010375000000003,
+          0.14497995833333335
+        ]
+      }
+    }
+  },
+  "shift": {
+    "pooled": {
+      "swan_iou": {
+        "episodes": 12000,
+        "answers": 9641,
+        "errors": 2744,
+        "requests": 0,
+        "mean_return": -0.33991666666666664,
+        "coverage": 0.8034166666666667,
+        "query_rate": 0.0,
+        "error_per_answer": 0.28461777823877193
+      },
+      "motion": {
+        "episodes": 12000,
+        "answers": 12000,
+        "errors": 2881,
+        "requests": 0,
+        "mean_return": -0.20041666666666666,
+        "coverage": 1.0,
+        "query_rate": 0.0,
+        "error_per_answer": 0.24008333333333334
+      },
+      "abstain": {
+        "episodes": 12000,
+        "answers": 0,
+        "errors": 0,
+        "requests": 0,
+        "mean_return": 0.0,
+        "coverage": 0.0,
+        "query_rate": 0.0,
+        "error_per_answer": null
+      },
+      "tuned_rule": {
+        "episodes": 12000,
+        "answers": 9591,
+        "errors": 1205,
+        "requests": 3826,
+        "mean_return": 0.23977666666666672,
+        "coverage": 0.79925,
+        "query_rate": 0.31883333333333336,
+        "error_per_answer": 0.12563861953915129
+      },
+      "fixed_mix": {
+        "episodes": 12000,
+        "answers": 9434,
+        "errors": 638,
+        "requests": 6291,
+        "mean_return": 0.4259683333333334,
+        "coverage": 0.7861666666666667,
+        "query_rate": 0.52425,
+        "error_per_answer": 0.06762772948908205
+      },
+      "adaptive_no_query": {
+        "episodes": 12000,
+        "answers": 6767,
+        "errors": 385,
+        "requests": 0,
+        "mean_return": 0.4035,
+        "coverage": 0.5639166666666666,
+        "query_rate": 0.0,
+        "error_per_answer": 0.05689374907640018
+      },
+      "adaptive": {
+        "episodes": 12000,
+        "answers": 9270,
+        "errors": 564,
+        "requests": 6375,
+        "mean_return": 0.44187500000000013,
+        "coverage": 0.7725,
+        "query_rate": 0.53125,
+        "error_per_answer": 0.060841423948220064
+      }
+    },
+    "adaptive_minus": {
+      "fixed_mix": {
+        "delta": 0.015906666666666666,
+        "ci95": [
+          0.005777458333333334,
+          0.026030166666666656
+        ]
+      },
+      "adaptive_no_query": {
+        "delta": 0.03837500000000005,
+        "ci95": [
+          0.02327091666666671,
+          0.05228370833333337
+        ]
+      },
+      "tuned_rule": {
+        "delta": 0.20209833333333335,
+        "ci95": [
+          0.1790765416666667,
+          0.22540320833333338
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "history": {
+    "11": [
+      {
+        "round": 1,
+        "rows": 1800,
+        "accepted": true,
+        "dev": {
+          "episodes": 2400,
+          "answers": 1896,
+          "errors": 65,
+          "requests": 1092,
+          "mean_return": 0.5726833333333334,
+          "coverage": 0.79,
+          "query_rate": 0.455,
+          "error_per_answer": 0.034282700421940926
+        },
+        "digest": "46ed582eb222dd97f81604cf78b00aa7c0c4b2690f1ce68e32f2d7b3d3247f97"
+      },
+      {
+        "round": 2,
+        "rows": 4800,
+        "accepted": false,
+        "dev": {
+          "episodes": 2400,
+          "answers": 1902,
+          "errors": 64,
+          "requests": 1133,
+          "mean_return": 0.5741916666666669,
+          "coverage": 0.7925,
+          "query_rate": 0.47208333333333335,
+          "error_per_answer": 0.033648790746582544
+        },
+        "digest": "1a78e9b05ded2d201f71785d76306faf34afad15c748a75fbf74d1938a07b410"
+      },
+      {
+        "round": 3,
+        "rows": 7800,
+        "accepted": true,
+        "dev": {
+          "episodes": 2400,
+          "answers": 1917,
+          "errors": 62,
+          "requests": 1150,
+          "mean_return": 0.5833333333333335,
+          "coverage": 0.79875,
+          "query_rate": 0.4791666666666667,
+          "error_per_answer": 0.03234220135628586
+        },
+        "digest": "7e05aa654dbd0ed27e9fad7269f24ad2caf00d50f5510e90343687a1821bb614"
+      }
+    ],
+    "29": [
+      {
+        "round": 1,
+        "rows": 1800,
+        "accepted": true,
+        "dev": {
+          "episodes": 2400,
+          "answers": 1968,
+          "errors": 61,
+          "requests": 1117,
+          "mean_return": 0.6091416666666667,
+          "coverage": 0.82,
+          "query_rate": 0.46541666666666665,
+          "error_per_answer": 0.030995934959349592
+        },
+        "digest": "ad53638cabbd3e3b3e63261c1a13f7c3e1886b4c90c850e3421e700910f2988b"
+      },
+      {
+        "round": 2,
+        "rows": 4800,
+        "accepted": false,
+        "dev": {
+          "episodes": 2400,
+          "answers": 1932,
+          "errors": 49,
+          "requests": 1217,
+          "mean_return": 0.6116416666666669,
+          "coverage": 0.805,
+          "query_rate": 0.5070833333333333,
+          "error_per_answer": 0.025362318840579712
+        },
+        "digest": "56374184856414f9966e1a0509cd43a66bf42e0c6754a87e5e68b23a9a514353"
+      },
+      {
+        "round": 3,
+        "rows": 7800,
+        "accepted": false,
+        "dev": {
+          "episodes": 2400,
+          "answers": 1934,
+          "errors": 52,
+          "requests": 1216,
+          "mean_return": 0.6063000000000002,
+          "coverage": 0.8058333333333333,
+          "query_rate": 0.5066666666666667,
+          "error_per_answer": 0.02688728024819028
+        },
+        "digest": "6d92647d5803e98400a88514c2e21aa9c43902f3ae1f1e64655f1f77e5353ea3"
+      }
+    ],
+    "47": [
+      {
+        "round": 1,
+        "rows": 1800,
+        "accepted": true,
+        "dev": {
+          "episodes": 2400,
+          "answers": 1840,
+          "errors": 60,
+          "requests": 1095,
+          "mean_return": 0.5595416666666667,
+          "coverage": 0.7666666666666667,
+          "query_rate": 0.45625,
+          "error_per_answer": 0.03260869565217391
+        },
+        "digest": "ea30d257eaf9e160c92fb96d3a2ad066869eb6c2b727691c600e3bade792f11e"
+      },
+      {
+        "round": 2,
+        "rows": 4800,
+        "accepted": true,
+        "dev": {
+          "episodes": 2400,
+          "answers": 1913,
+          "errors": 65,
+          "requests": 1291,
+          "mean_return": 0.5648416666666668,
+          "coverage": 0.7970833333333334,
+          "query_rate": 0.5379166666666667,
+          "error_per_answer": 0.03397804495556717
+        },
+        "digest": "89729b6c2c88695e6470619baf6f834e764ae2ee568653f1d95df70798d04d63"
+      },
+      {
+        "round": 3,
+        "rows": 7800,
+        "accepted": true,
+        "dev": {
+          "episodes": 2400,
+          "answers": 1923,
+          "errors": 61,
+          "requests": 1214,
+          "mean_return": 0.5831166666666667,
+          "coverage": 0.80125,
+          "query_rate": 0.5058333333333334,
+          "error_per_answer": 0.031721268850754034
+        },
+        "digest": "b7c081d4facb88279f019c9d99a31a22ec494d0e34cd10cbc00b6742b99721e8"
+      }
+    ]
+  },
+  "seeds": [
+    {
+      "seed": 11,
+      "split": "test",
+      "digest": "d3898aec734da8c6de89f4f087f0a4c809a60cb742ec292420481b47837119b9",
+      "adaptive": {
+        "episodes": 4000,
+        "answers": 3200,
+        "errors": 77,
+        "requests": 1804,
+        "mean_return": 0.6225700000000002,
+        "coverage": 0.8,
+        "query_rate": 0.451,
+        "error_per_answer": 0.0240625
+      },
+      "control": {
+        "episodes": 4000,
+        "answers": 3263,
+        "errors": 91,
+        "requests": 1831,
+        "mean_return": 0.6196050000000001,
+        "coverage": 0.81575,
+        "query_rate": 0.45775,
+        "error_per_answer": 0.027888446215139442
+      }
+    },
+    {
+      "seed": 11,
+      "split": "shift",
+      "digest": "ebdf556e1537f999a3c7d4a283f49b711a0b821993499005796d385dc2939d1b",
+      "adaptive": {
+        "episodes": 4000,
+        "answers": 3054,
+        "errors": 195,
+        "requests": 2092,
+        "mean_return": 0.42561000000000015,
+        "coverage": 0.7635,
+        "query_rate": 0.523,
+        "error_per_answer": 0.06385068762278978
+      },
+      "control": {
+        "episodes": 4000,
+        "answers": 3112,
+        "errors": 215,
+        "requests": 2123,
+        "mean_return": 0.4137150000000001,
+        "coverage": 0.778,
+        "query_rate": 0.53075,
+        "error_per_answer": 0.06908740359897173
+      }
+    },
+    {
+      "seed": 29,
+      "split": "test",
+      "digest": "2eb5dcda81b7c9ea955b6edc83144ad640d97572b225bff380b52683384e02a7",
+      "adaptive": {
+        "episodes": 4000,
+        "answers": 3177,
+        "errors": 85,
+        "requests": 1991,
+        "mean_return": 0.5984050000000001,
+        "coverage": 0.79425,
+        "query_rate": 0.49775,
+        "error_per_answer": 0.02675480012590494
+      },
+      "control": {
+        "episodes": 4000,
+        "answers": 3239,
+        "errors": 118,
+        "requests": 1916,
+        "mean_return": 0.5760300000000002,
+        "coverage": 0.80975,
+        "query_rate": 0.479,
+        "error_per_answer": 0.03643099722136462
+      }
+    },
+    {
+      "seed": 29,
+      "split": "shift",
+      "digest": "0a042f2280959f79a07e0e19251da674a1fc04043ee113717720b36752b3e89e",
+      "adaptive": {
+        "episodes": 4000,
+        "answers": 3149,
+        "errors": 190,
+        "requests": 2161,
+        "mean_return": 0.4525050000000001,
+        "coverage": 0.78725,
+        "query_rate": 0.54025,
+        "error_per_answer": 0.06033661479834868
+      },
+      "control": {
+        "episodes": 4000,
+        "answers": 3120,
+        "errors": 220,
+        "requests": 2138,
+        "mean_return": 0.40879000000000015,
+        "coverage": 0.78,
+        "query_rate": 0.5345,
+        "error_per_answer": 0.07051282051282051
+      }
+    },
+    {
+      "seed": 47,
+      "split": "test",
+      "digest": "afbd3f644fe3bd702b2f73ace3044a98e5234f1ecb4232e3891094ed73b61d89",
+      "adaptive": {
+        "episodes": 4000,
+        "answers": 3107,
+        "errors": 88,
+        "requests": 1955,
+        "mean_return": 0.578775,
+        "coverage": 0.77675,
+        "query_rate": 0.48875,
+        "error_per_answer": 0.02832314129385259
+      },
+      "control": {
+        "episodes": 4000,
+        "answers": 3192,
+        "errors": 98,
+        "requests": 1983,
+        "mean_return": 0.5862650000000001,
+        "coverage": 0.798,
+        "query_rate": 0.49575,
+        "error_per_answer": 0.03070175438596491
+      }
+    },
+    {
+      "seed": 47,
+      "split": "shift",
+      "digest": "ec05fd0d64bce83c410a53f8bf19b12a18e3c0b95b4d5fc4e5d3ebca196bb1e7",
+      "adaptive": {
+        "episodes": 4000,
+        "answers": 3085,
+        "errors": 189,
+        "requests": 2172,
+        "mean_return": 0.4372600000000001,
+        "coverage": 0.77125,
+        "query_rate": 0.543,
+        "error_per_answer": 0.06126418152350081
+      },
+      "control": {
+        "episodes": 4000,
+        "answers": 3147,
+        "errors": 209,
+        "requests": 2160,
+        "mean_return": 0.42830000000000007,
+        "coverage": 0.78675,
+        "query_rate": 0.54,
+        "error_per_answer": 0.06641245630759453
+      }
+    }
+  ],
+  "pooled": {
+    "test": {
+      "adaptive": {
+        "episodes": 12000,
+        "answers": 9484,
+        "errors": 250,
+        "requests": 5750,
+        "mean_return": 0.5999166666666668,
+        "coverage": 0.7903333333333333,
+        "query_rate": 0.4791666666666667,
+        "error_per_answer": 0.026360185575706453
+      },
+      "control": {
+        "episodes": 12000,
+        "answers": 9694,
+        "errors": 307,
+        "requests": 5730,
+        "mean_return": 0.5939666666666669,
+        "coverage": 0.8078333333333333,
+        "query_rate": 0.4775,
+        "error_per_answer": 0.03166907365380648
+      },
+      "adaptive_minus_control": {
+        "delta": 0.0059499999999999996,
+        "ci95": [
+          -0.0020538333333333337,
+          0.013756749999999998
+        ]
+      }
+    },
+    "shift": {
+      "adaptive": {
+        "episodes": 12000,
+        "answers": 9288,
+        "errors": 574,
+        "requests": 6425,
+        "mean_return": 0.4384583333333334,
+        "coverage": 0.774,
+        "query_rate": 0.5354166666666667,
+        "error_per_answer": 0.06180017226528854
+      },
+      "control": {
+        "episodes": 12000,
+        "answers": 9379,
+        "errors": 644,
+        "requests": 6421,
+        "mean_return": 0.4169350000000001,
+        "coverage": 0.7815833333333333,
+        "query_rate": 0.5350833333333334,
+        "error_per_answer": 0.06866403667768418
+      },
+      "adaptive_minus_control": {
+        "delta": 0.021523333333333332,
+        "ci95": [
+          0.011146666666666666,
+          0.03218870833333333
+        ]
+      }
+    }
+  }
+}

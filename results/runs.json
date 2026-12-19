@@ -1,0 +1,469 @@
+{
+  "env": {
+    "python": "3.12.16",
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "node": "v24.18.0",
+    "device": "cpu"
+  },
+  "rounds": [
+    {
+      "seed": 11,
+      "adaptive": false,
+      "round": 1,
+      "mixture": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "train_hash": "46ed582eb222dd97f81604cf78b00aa7c0c4b2690f1ce68e32f2d7b3d3247f97",
+      "dev": {
+        "episodes": 2400,
+        "answers": 1896,
+        "errors": 65,
+        "requests": 1092,
+        "mean_return": 0.5726833333333334,
+        "coverage": 0.79,
+        "query_rate": 0.455,
+        "error_per_answer": 0.034282700421940926
+      },
+      "accepted": true
+    },
+    {
+      "seed": 11,
+      "adaptive": false,
+      "round": 2,
+      "mixture": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "train_hash": "088afaec09eb6b0bb616c383af340511128a8304fa52114a0a1c682a334e66b0",
+      "dev": {
+        "episodes": 2400,
+        "answers": 1914,
+        "errors": 67,
+        "requests": 1165,
+        "mean_return": 0.5705416666666667,
+        "coverage": 0.7975,
+        "query_rate": 0.48541666666666666,
+        "error_per_answer": 0.03500522466039707
+      },
+      "accepted": false
+    },
+    {
+      "seed": 11,
+      "adaptive": false,
+      "round": 3,
+      "mixture": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "train_hash": "381b25669c0cddd0f30ff58d079b12d017dda60fc344d712de749264f1878b40",
+      "dev": {
+        "episodes": 2400,
+        "answers": 1915,
+        "errors": 64,
+        "requests": 1155,
+        "mean_return": 0.5779583333333335,
+        "coverage": 0.7979166666666667,
+        "query_rate": 0.48125,
+        "error_per_answer": 0.03342036553524804
+      },
+      "accepted": true
+    },
+    {
+      "seed": 11,
+      "adaptive": true,
+      "round": 1,
+      "mixture": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "train_hash": "46ed582eb222dd97f81604cf78b00aa7c0c4b2690f1ce68e32f2d7b3d3247f97",
+      "dev": {
+        "episodes": 2400,
+        "answers": 1896,
+        "errors": 65,
+        "requests": 1092,
+        "mean_return": 0.5726833333333334,
+        "coverage": 0.79,
+        "query_rate": 0.455,
+        "error_per_answer": 0.034282700421940926
+      },
+      "accepted": true
+    },
+    {
+      "seed": 11,
+      "adaptive": true,
+      "round": 2,
+      "mixture": [
+        0.2574065918226806,
+        0.3211139315513845,
+        0.4214794766259349
+      ],
+      "train_hash": "a95b40a0e6c8232fa33e9c2fb44a2bee191ec0770d39ecda05e64b4b2da45ef2",
+      "dev": {
+        "episodes": 2400,
+        "answers": 1837,
+        "errors": 51,
+        "requests": 1178,
+        "mean_return": 0.5708166666666667,
+        "coverage": 0.7654166666666666,
+        "query_rate": 0.49083333333333334,
+        "error_per_answer": 0.027762656505171474
+      },
+      "accepted": false
+    },
+    {
+      "seed": 11,
+      "adaptive": true,
+      "round": 3,
+      "mixture": [
+        0.2606072379175044,
+        0.342181327220061,
+        0.3972114348624346
+      ],
+      "train_hash": "e5fccfb347744498fb297189c9cdfbb3d32e30797bfcc316a7a52d26a71bcad1",
+      "dev": {
+        "episodes": 2400,
+        "answers": 1849,
+        "errors": 46,
+        "requests": 1115,
+        "mean_return": 0.5909583333333334,
+        "coverage": 0.7704166666666666,
+        "query_rate": 0.46458333333333335,
+        "error_per_answer": 0.024878312601406164
+      },
+      "accepted": true
+    },
+    {
+      "seed": 29,
+      "adaptive": false,
+      "round": 1,
+      "mixture": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "train_hash": "ad53638cabbd3e3b3e63261c1a13f7c3e1886b4c90c850e3421e700910f2988b",
+      "dev": {
+        "episodes": 2400,
+        "answers": 1968,
+        "errors": 61,
+        "requests": 1117,
+        "mean_return": 0.6091416666666667,
+        "coverage": 0.82,
+        "query_rate": 0.46541666666666665,
+        "error_per_answer": 0.030995934959349592
+      },
+      "accepted": true
+    },
+    {
+      "seed": 29,
+      "adaptive": false,
+      "round": 2,
+      "mixture": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "train_hash": "ffe819c26b8100f9a192f62322a43834db4d4e126da1c309c2e81ba8594be1e4",
+      "dev": {
+        "episodes": 2400,
+        "answers": 1957,
+        "errors": 52,
+        "requests": 1247,
+        "mean_return": 0.6135583333333334,
+        "coverage": 0.8154166666666667,
+        "query_rate": 0.5195833333333333,
+        "error_per_answer": 0.026571282575370465
+      },
+      "accepted": false
+    },
+    {
+      "seed": 29,
+      "adaptive": false,
+      "round": 3,
+      "mixture": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "train_hash": "66803fe43068229acbb6b239d054b8834e679a67f0530bc8d1b34a14f5cf09c1",
+      "dev": {
+        "episodes": 2400,
+        "answers": 1941,
+        "errors": 50,
+        "requests": 1296,
+        "mean_return": 0.6073833333333334,
+        "coverage": 0.80875,
+        "query_rate": 0.54,
+        "error_per_answer": 0.02575991756826378
+      },
+      "accepted": false
+    },
+    {
+      "seed": 29,
+      "adaptive": true,
+      "round": 1,
+      "mixture": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "train_hash": "ad53638cabbd3e3b3e63261c1a13f7c3e1886b4c90c850e3421e700910f2988b",
+      "dev": {
+        "episodes": 2400,
+        "answers": 1968,
+        "errors": 61,
+        "requests": 1117,
+        "mean_return": 0.6091416666666667,
+        "coverage": 0.82,
+        "query_rate": 0.46541666666666665,
+        "error_per_answer": 0.030995934959349592
+      },
+      "accepted": true
+    },
+    {
+      "seed": 29,
+      "adaptive": true,
+      "round": 2,
+      "mixture": [
+        0.2564663794429912,
+        0.3603362055700877,
+        0.38319741498692106
+      ],
+      "train_hash": "de1a736ffcbbd54d05b3295b24cb887e402319178f5d11ca915cecefe02f7560",
+      "dev": {
+        "episodes": 2400,
+        "answers": 1927,
+        "errors": 47,
+        "requests": 1166,
+        "mean_return": 0.61755,
+        "coverage": 0.8029166666666666,
+        "query_rate": 0.48583333333333334,
+        "error_per_answer": 0.024390243902439025
+      },
+      "accepted": true
+    },
+    {
+      "seed": 29,
+      "adaptive": true,
+      "round": 3,
+      "mixture": [
+        0.26216743170373014,
+        0.39934154819733503,
+        0.3384910200989349
+      ],
+      "train_hash": "a5ead22dd0d8fd51962c684602215b945fb5c1fca7ad66177d685245520acce4",
+      "dev": {
+        "episodes": 2400,
+        "answers": 1909,
+        "errors": 49,
+        "requests": 1250,
+        "mean_return": 0.5995833333333335,
+        "coverage": 0.7954166666666667,
+        "query_rate": 0.5208333333333334,
+        "error_per_answer": 0.02566788894709272
+      },
+      "accepted": false
+    },
+    {
+      "seed": 47,
+      "adaptive": false,
+      "round": 1,
+      "mixture": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "train_hash": "ea30d257eaf9e160c92fb96d3a2ad066869eb6c2b727691c600e3bade792f11e",
+      "dev": {
+        "episodes": 2400,
+        "answers": 1840,
+        "errors": 60,
+        "requests": 1095,
+        "mean_return": 0.5595416666666667,
+        "coverage": 0.7666666666666667,
+        "query_rate": 0.45625,
+        "error_per_answer": 0.03260869565217391
+      },
+      "accepted": true
+    },
+    {
+      "seed": 47,
+      "adaptive": false,
+      "round": 2,
+      "mixture": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "train_hash": "9b411eca8ae81c9e48ad6a53a11867e0aa41ab4ac682ca9b5841fae045d67c4f",
+      "dev": {
+        "episodes": 2400,
+        "answers": 1895,
+        "errors": 65,
+        "requests": 1208,
+        "mean_return": 0.5635666666666668,
+        "coverage": 0.7895833333333333,
+        "query_rate": 0.5033333333333333,
+        "error_per_answer": 0.03430079155672823
+      },
+      "accepted": false
+    },
+    {
+      "seed": 47,
+      "adaptive": false,
+      "round": 3,
+      "mixture": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "train_hash": "a1ac003d4016c4d91f146c64e36cff980f44bd240bb7e2cf636073a22eafb017",
+      "dev": {
+        "episodes": 2400,
+        "answers": 1914,
+        "errors": 61,
+        "requests": 1177,
+        "mean_return": 0.5821416666666668,
+        "coverage": 0.7975,
+        "query_rate": 0.49041666666666667,
+        "error_per_answer": 0.03187042842215256
+      },
+      "accepted": true
+    },
+    {
+      "seed": 47,
+      "adaptive": true,
+      "round": 1,
+      "mixture": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "train_hash": "ea30d257eaf9e160c92fb96d3a2ad066869eb6c2b727691c600e3bade792f11e",
+      "dev": {
+        "episodes": 2400,
+        "answers": 1840,
+        "errors": 60,
+        "requests": 1095,
+        "mean_return": 0.5595416666666667,
+        "coverage": 0.7666666666666667,
+        "query_rate": 0.45625,
+        "error_per_answer": 0.03260869565217391
+      },
+      "accepted": true
+    },
+    {
+      "seed": 47,
+      "adaptive": true,
+      "round": 2,
+      "mixture": [
+        0.26540646224399944,
+        0.3658027236980915,
+        0.36879081405790914
+      ],
+      "train_hash": "e9e4e560de1a3233b897986f1f0c9caf56fc6d5e7eca7b0a89c4b943c1dcd91f",
+      "dev": {
+        "episodes": 2400,
+        "answers": 1879,
+        "errors": 57,
+        "requests": 1257,
+        "mean_return": 0.5698916666666668,
+        "coverage": 0.7829166666666667,
+        "query_rate": 0.52375,
+        "error_per_answer": 0.03033528472591804
+      },
+      "accepted": true
+    },
+    {
+      "seed": 47,
+      "adaptive": true,
+      "round": 3,
+      "mixture": [
+        0.27181512705615546,
+        0.39596330210093494,
+        0.33222157084290965
+      ],
+      "train_hash": "8f91550659940ed95c19703804390b7b48fc941590c46b86565e3c15ff216f85",
+      "dev": {
+        "episodes": 2400,
+        "answers": 1861,
+        "errors": 50,
+        "requests": 1198,
+        "mean_return": 0.5814000000000001,
+        "coverage": 0.7754166666666666,
+        "query_rate": 0.49916666666666665,
+        "error_per_answer": 0.026867275658248254
+      },
+      "accepted": true
+    }
+  ],
+  "splits": [
+    {
+      "seed": 11,
+      "split": "test",
+      "digest": "565af834cc5dd64c9091b58af5e0eed97f7ba551219e23c928bdd9694dc8185a",
+      "dev_digest": "c77737201473b8b440adf4ce0b467d802e35f6aaf0473834ed91b1cd5c929d3e",
+      "rule": [
+        0.4,
+        -0.5
+      ]
+    },
+    {
+      "seed": 11,
+      "split": "shift",
+      "digest": "f5bf1ba20eef5e6b4d01d73bd7157997f5d0566d8ebc79339326f3fc30ec9a3c",
+      "dev_digest": "c77737201473b8b440adf4ce0b467d802e35f6aaf0473834ed91b1cd5c929d3e",
+      "rule": [
+        0.4,
+        -0.5
+      ]
+    },
+    {
+      "seed": 29,
+      "split": "test",
+      "digest": "3b84024f5fe77b467496ac2c65933b00b4dde37cfe4f468edb3f7087becb9a7e",
+      "dev_digest": "c7c749762e3f50ae0ea85cc6e116c75b672c1072cd3175841be5c212891b1f63",
+      "rule": [
+        0.4,
+        -0.5
+      ]
+    },
+    {
+      "seed": 29,
+      "split": "shift",
+      "digest": "2f94f243dc6d47da3d9428a966ef2214eae06a03da28521d9dcecd0ae5fb2a71",
+      "dev_digest": "c7c749762e3f50ae0ea85cc6e116c75b672c1072cd3175841be5c212891b1f63",
+      "rule": [
+        0.4,
+        -0.5
+      ]
+    },
+    {
+      "seed": 47,
+      "split": "test",
+      "digest": "6f858f3a6eabf8c8d7cf29c05338a6f44b792dc5d5664be5be9f0e8602339d55",
+      "dev_digest": "a198314bce3c4ab72b5d0c1f000b6a705b2f7aba7b2c6e6e21ff59c18f966306",
+      "rule": [
+        0.4,
+        -0.5
+      ]
+    },
+    {
+      "seed": 47,
+      "split": "shift",
+      "digest": "415a2dbfe1a021970fedfdb6509699e2111bd3870f309409b806b53d6610e179",
+      "dev_digest": "a198314bce3c4ab72b5d0c1f000b6a705b2f7aba7b2c6e6e21ff59c18f966306",
+      "rule": [
+        0.4,
+        -0.5
+      ]
+    }
+  ]
+}
